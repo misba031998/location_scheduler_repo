@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Call Firebase Function
-        run: curl -X POST https://location-rav4.onrender.com/Api/receive-location
+        run: curl -X POST https://location-enter-firebase-to-database.onrender.com/sendLocationDataToSQL
