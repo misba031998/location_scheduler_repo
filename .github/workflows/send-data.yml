@@ -1,0 +1,13 @@
+name: Send Data Every 5 Hours
+
+on:
+  schedule:
+    - cron: '0 */5 * * *'  # Every 5 hours
+  workflow_dispatch:       # Optional manual trigger
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call Firebase Function
+        run: curl -X POST https://location-rav4.onrender.com/Api/receive-location
